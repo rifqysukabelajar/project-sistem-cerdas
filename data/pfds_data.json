@@ -1,0 +1,260 @@
+{
+  "profile": {
+    "name": "Pengguna Contoh",
+    "income_type": "tidak tetap",
+    "dependents": 1,
+    "opening_balance": 1350000.0,
+    "min_buffer": 1300000.0,
+    "warning_threshold": 0.9,
+    "approval_mode": "manual",
+    "conservative_income": 0.0
+  },
+  "income_records": [
+    {
+      "month": "2026-08",
+      "amount": 3500000.0
+    },
+    {
+      "month": "2026-09",
+      "amount": 4000000.0
+    },
+    {
+      "month": "2026-10",
+      "amount": 2500000.0
+    },
+    {
+      "month": "2026-11",
+      "amount": 3000000.0
+    }
+  ],
+  "categories": [
+    {
+      "name": "Makan",
+      "classification": "esensial",
+      "priority": "tinggi",
+      "budget": 1000000.0,
+      "min_budget": 700000.0,
+      "max_budget": 1200000.0,
+      "max_change": 50000.0,
+      "auto_allowed": false,
+      "min_need": 700000.0,
+      "min_need_confirmed": true
+    },
+    {
+      "name": "Sewa Kos",
+      "classification": "kewajiban",
+      "priority": "tinggi",
+      "budget": 800000.0,
+      "min_budget": 800000.0,
+      "max_budget": 800000.0,
+      "max_change": 0.0,
+      "auto_allowed": false,
+      "min_need": 800000.0,
+      "min_need_confirmed": true
+    },
+    {
+      "name": "Transport",
+      "classification": "esensial",
+      "priority": "sedang",
+      "budget": 300000.0,
+      "min_budget": 300000.0,
+      "max_budget": 400000.0,
+      "max_change": 50000.0,
+      "auto_allowed": true,
+      "min_need": 350000.0,
+      "min_need_confirmed": true
+    },
+    {
+      "name": "Tagihan",
+      "classification": "esensial",
+      "priority": "sedang",
+      "budget": 200000.0,
+      "min_budget": 200000.0,
+      "max_budget": 250000.0,
+      "max_change": 0.0,
+      "auto_allowed": false,
+      "min_need": 200000.0,
+      "min_need_confirmed": true
+    },
+    {
+      "name": "Hiburan",
+      "classification": "fleksibel",
+      "priority": "tinggi",
+      "budget": 300000.0,
+      "min_budget": 100000.0,
+      "max_budget": 400000.0,
+      "max_change": 50000.0,
+      "auto_allowed": true,
+      "min_need": 0.0,
+      "min_need_confirmed": false
+    },
+    {
+      "name": "Jajan",
+      "classification": "fleksibel",
+      "priority": "rendah",
+      "budget": 300000.0,
+      "min_budget": 50000.0,
+      "max_budget": 400000.0,
+      "max_change": 50000.0,
+      "auto_allowed": true,
+      "min_need": 0.0,
+      "min_need_confirmed": false
+    },
+    {
+      "name": "Langganan",
+      "classification": "fleksibel",
+      "priority": "rendah",
+      "budget": 150000.0,
+      "min_budget": 100000.0,
+      "max_budget": 200000.0,
+      "max_change": 50000.0,
+      "auto_allowed": true,
+      "min_need": 0.0,
+      "min_need_confirmed": false
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "date": "2026-11-01",
+      "type": "pemasukan",
+      "category": "Pendapatan",
+      "amount": 2500000.0,
+      "note": "Pendapatan utama"
+    },
+    {
+      "id": 2,
+      "date": "2026-11-15",
+      "type": "pemasukan",
+      "category": "Pendapatan",
+      "amount": 500000.0,
+      "note": "Pendapatan tambahan"
+    },
+    {
+      "id": 3,
+      "date": "2026-11-02",
+      "type": "pengeluaran",
+      "category": "Sewa Kos",
+      "amount": 800000.0,
+      "note": "Sewa bulanan"
+    },
+    {
+      "id": 4,
+      "date": "2026-11-03",
+      "type": "pengeluaran",
+      "category": "Makan",
+      "amount": 400000.0,
+      "note": ""
+    },
+    {
+      "id": 5,
+      "date": "2026-11-12",
+      "type": "pengeluaran",
+      "category": "Makan",
+      "amount": 350000.0,
+      "note": ""
+    },
+    {
+      "id": 6,
+      "date": "2026-11-24",
+      "type": "pengeluaran",
+      "category": "Makan",
+      "amount": 250000.0,
+      "note": ""
+    },
+    {
+      "id": 7,
+      "date": "2026-11-05",
+      "type": "pengeluaran",
+      "category": "Transport",
+      "amount": 200000.0,
+      "note": ""
+    },
+    {
+      "id": 8,
+      "date": "2026-11-20",
+      "type": "pengeluaran",
+      "category": "Transport",
+      "amount": 150000.0,
+      "note": ""
+    },
+    {
+      "id": 9,
+      "date": "2026-11-06",
+      "type": "pengeluaran",
+      "category": "Tagihan",
+      "amount": 200000.0,
+      "note": "Listrik & pulsa"
+    },
+    {
+      "id": 10,
+      "date": "2026-11-08",
+      "type": "pengeluaran",
+      "category": "Hiburan",
+      "amount": 250000.0,
+      "note": ""
+    },
+    {
+      "id": 11,
+      "date": "2026-11-22",
+      "type": "pengeluaran",
+      "category": "Hiburan",
+      "amount": 150000.0,
+      "note": ""
+    },
+    {
+      "id": 12,
+      "date": "2026-11-10",
+      "type": "pengeluaran",
+      "category": "Langganan",
+      "amount": 100000.0,
+      "note": ""
+    },
+    {
+      "id": 13,
+      "date": "2026-11-14",
+      "type": "pengeluaran",
+      "category": "Jajan",
+      "amount": 200000.0,
+      "note": ""
+    },
+    {
+      "id": 14,
+      "date": "2026-11-26",
+      "type": "pengeluaran",
+      "category": "Jajan",
+      "amount": 150000.0,
+      "note": ""
+    }
+  ],
+  "goals": [
+    {
+      "name": "Dana Darurat",
+      "target": 6000000.0,
+      "saved": 1000000.0,
+      "deadline": "2027-12-14",
+      "priority": "tinggi",
+      "monthly_contribution": 200000.0
+    },
+    {
+      "name": "Laptop",
+      "target": 8000000.0,
+      "saved": 2000000.0,
+      "deadline": "2027-10-10",
+      "priority": "sedang",
+      "monthly_contribution": 100000.0
+    },
+    {
+      "name": "Liburan",
+      "target": 3000000.0,
+      "saved": 0.0,
+      "deadline": "2027-08-11",
+      "priority": "rendah",
+      "monthly_contribution": 0.0
+    }
+  ],
+  "weekly_budgets": {},
+  "budget_scenarios": [],
+  "inference_logs": [],
+  "budget_change_logs": []
+}
